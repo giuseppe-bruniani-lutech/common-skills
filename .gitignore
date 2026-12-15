@@ -1,0 +1,5 @@
+graphify-out/
+skills/skill-guard/reports/
+.env
+.env.*
+!.env.example
