@@ -1,5 +1,13 @@
 # Decisioni
 
+## Distribuzione autonoma
+
+Le skill in `skills/` includono i propri file di supporto e fanno riferimento
+ai file rispetto alla cartella della skill, senza percorsi personali.
+Gli script distribuiti sono quelli delle skill selezionate. La documentazione
+indica Windows come piattaforma verificata. Lo scanner non garantisce che una
+skill sia sicura.
+
 ## myKiro
 
 - Il nome visualizzato è `myKiro`. L'identificatore Copilot è `mykiro`,

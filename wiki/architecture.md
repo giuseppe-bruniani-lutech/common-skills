@@ -1,7 +1,16 @@
 # Architettura
 
-Il repository conserva skill Copilot di progetto in `.github/skills/`.
+Il repository conserva skill Copilot di progetto in `.github/skills/` e
+skill da installare separatamente in `skills/`.
 Ogni skill ha una propria cartella con `SKILL.md` e le eventuali risorse richiamate.
+
+- `aircraft-manual` contiene una guida di scrittura senza script.
+- `graphify` usa `scripts/graphify.ps1` per indicizzare file e interrogare il grafo locale.
+- `skill-guard` usa `scan.ps1` e `rules.json` per analizzare staticamente una cartella.
+
+`graphify` scrive i risultati in `graphify-out/` nella root analizzata.
+`skill-guard` scrive i report in `reports/` accanto allo scanner, salvo diversa configurazione.
+I risultati generati possono contenere percorsi o estratti locali e non devono essere pubblicati senza verifica.
 
 `mykiro` contiene esattamente tre documenti: `SKILL.md`,
 `requirements-design.md` e `tasks-implementation.md`.
